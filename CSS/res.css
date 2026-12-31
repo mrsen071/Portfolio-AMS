@@ -254,7 +254,7 @@ img, video, iframe {
         border-radius: 18px;
     }
     .logo-container { gap: 9px; }
-    .logo { width: 34px; height: 34px; }
+    .logo { width: 34px; height: 34px; font-size: 1rem; }
     .logo-text { font-size: 1.35rem; }
     .logo-text span { font-size: 1.65rem; }
     .nav-links { gap: 10px 17px; }

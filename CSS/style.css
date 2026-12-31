@@ -48,6 +48,7 @@ header {
     justify-content: center;
     text-decoration: none;
     color: #ffffff;
+    font-size: 1.3rem;
     transition: all 0.3s ease-in;
 }
 .logo:hover{
