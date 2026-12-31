@@ -1,7 +1,7 @@
 # Portfolio Website
 Which describes all about me ....
 
-🔗 **[View Live Demo](https://mrsen071.github.io/My-portfolio/)**
+🔗 **[View Live Demo](https://mrsen071.github.io/Portfolio-AMS/)**
 
 ![Project Screenshot](/images/SS-portfolio.png)
 
