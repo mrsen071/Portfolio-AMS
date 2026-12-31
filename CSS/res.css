@@ -319,6 +319,7 @@ img, video, iframe {
         height: auto;
         padding: 10px;
         gap: 12px;
+        cursor: none;
     }
     .abt-logo i { font-size: 2.2rem; }
     .abt-logo-text h2 { font-size: 1rem; }
@@ -337,6 +338,38 @@ img, video, iframe {
         padding: 12px;
         gap: 12px;
         border-radius: 16px;
+        cursor: none;
+    }
+    .edu-info:hover{
+    .edu-logo{
+        transition: .5s;
+        color:aquamarine;
+    }
+        transition: .5s;
+        transform:translateY(-3px);
+        box-shadow: 0 0 10px rgba(206, 172, 86, 0.35);
+        border: 0.3px solid #F5B041;
+    .edu-text h1{
+        transition: .5s;
+        color: aquamarine;
+
+    }
+}
+    .edu-info::after{
+        content: "";
+        padding-left: 0;
+        position: absolute;
+        height: 50px;
+        width: 5px;
+        background:  #F5B041;
+        left: 0;
+        border-top-right-radius: 50px;
+        border-bottom-right-radius: 50px;
+        transition: .5s;
+    }
+    .edu-info:hover::after{
+        transition: .5s;
+        height: 90px;
     }
     .edu-logo { width: 65px; height: 65px; min-width: 65px; font-size: 2.5rem; border-radius: 12px; }
     .edu-text { gap: 5px; min-width: 0; }

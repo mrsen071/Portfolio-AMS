@@ -404,7 +404,6 @@ header {
     gap: 15px;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
     
 }
 .abt-logo {
@@ -420,6 +419,7 @@ header {
     color: #8b5cf6;
     transition: .5s;
     position: relative;
+    cursor: pointer;
 }
 
 .abt-logo:hover{
@@ -553,13 +553,39 @@ header {
     align-items: center;
     gap: 20px;
     padding: 20px;
-    transition: all .5s ease-in-out;
+    transition:  .5s ;
+    position: relative;
 }
 .edu-info:hover{
-    transition: all .5s ease-in-out;
-    transform: scale(1.03);
-    border: 1px solid rgb(210, 132, 16);
+    .edu-logo{
+        transition: .5s;
+        color:  aquamarine;
+    }
+    transform: scale(1.04);
+    box-shadow: 0 0 20px rgba(206, 172, 86, 0.25);
+    transition: .5s;
+    border: 1px solid #F5B041;
+    .edu-text h1{
+        transition: .5s;
+        color: aquamarine;
 
+    }
+}
+.edu-info::after{
+    content: "";
+    padding-left: 0;
+    position: absolute;
+    height: 90px;
+    width: 8px;
+    background:  #F5B041;
+    left: 0;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    transition: .5s;
+}
+.edu-info:hover::after{
+    transition: .5s;
+    height: 120px;
 }
 .edu-logo{
     height: 130px;
@@ -581,6 +607,7 @@ header {
 }
 .edu-text h1,h3{
     color: #ffffff;
+    transition: .5s;
 }
 .edu-text span{
     color: #8b5cf6;
