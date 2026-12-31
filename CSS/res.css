@@ -1,0 +1,491 @@
+@keyframes float {
+    0%{
+        transform: translateY(5px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(5px);
+    }
+}
+
+/* ---------- Global responsive safeguards ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-padding-top: 90px;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+.msg-con {
+    display: none !important;
+}
+
+/* ---------- Medium screens / small laptops ---------- */
+@media (max-width: 1279px) {
+    .navbar {
+        width: calc(100% - 40px);
+        height: auto;
+        min-height: 68px;
+        margin-top: 18px;
+        padding: 12px 20px;
+        gap: 18px;
+        border-radius: 24px;
+    }
+
+    .logo-text { font-size: 1.8rem; }
+    .logo-text span { font-size: 2.2rem; }
+    .nav-links { gap: clamp(14px, 2.5vw, 34px); }
+    .nav-links a { font-size: 1rem; }
+    .con-btn { margin-right: 0; flex-shrink: 0; }
+
+    .hero {
+        min-height: 720px;
+        height: auto;
+        width: 100%;
+        padding-bottom: 45px;
+        background-position: center;
+    }
+
+    .hero-text {
+        width: min(75%, 850px);
+        padding: 190px 30px 0;
+    }
+
+    .name { font-size: clamp(3rem, 5.5vw, 4.5rem); }
+    .hero-text h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
+    .description { max-width: 100%; }
+    .btn-con { margin-left: 0; padding-left: 0; }
+    .primary-btn { margin-left: 30px; }
+    .spl-logo-con { width: min(75%, 700px); margin-left: 25px; }
+    .spl, .grow { width: 32%; }
+    .separator{display: none;}
+
+    .about {
+        height: auto;
+        min-height: 100vh;
+        padding: 110px 25px 60px;
+    }
+
+    .abt-con {
+        width: 100%;
+        height: auto;
+        padding: 0;
+        gap: 35px;
+        justify-content: center;
+    }
+
+    .abt-img { flex: 0 0 260px; width: 260px; height: 350px; }
+    .abt-text { width: auto; height: auto; flex: 1; min-width: 0; padding: 25px; }
+    .abt-text h1 { font-size: clamp(2.4rem, 4vw, 4rem); }
+    .abt-logo-con { width: 100%; height: auto; }
+    .abt-logo { width: calc(50% - 10px); }
+
+    .Education, .skills, .projects, .contact {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 25px 55px;
+    }
+
+    .Section-heading { width: 100%; height: auto; min-height: 170px; }
+    .H-line { margin-top: 25px; width: 65%; }
+    .E-container { width: 100%; }
+    .edu-info { width: min(100%, 520px); }
+    .dev-container {
+        width: 100%;
+        height: auto;
+        padding: 0;
+        align-items: stretch;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .dev-first-con, .dev-second-con { width: min(100%, 700px); }
+    .dev-img-text-con, .dev-logo-con { width: 100%; }
+    .prog-con, .tool-con { width: 100%; }
+    .Academic-con { width: 100%; height: auto; padding: 15px 0 0; }
+    .sub-aca-con { width: 100%; height: auto; }
+    .acc-img-text, .acc-logo-con { width: 50%; }
+
+    .portfolio-grid {
+        width: 100%;
+        height: auto;
+        gap: 18px;
+    }
+    .portfolio-card { width: calc(50% - 12px); }
+    .more-project { width: 100%; }
+
+    .mail-msg-con {
+        width: 100%;
+        height: auto;
+        padding: 20px 0 0;
+        gap: 20px;
+    }
+    .mail { width: 38%; }
+    .c-msg { width: 62%; }
+    .msg-input { width: calc(100% - 40px); }
+    #btn { width: calc(100% - 40px); }
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 900px) {
+    .navbar {
+        position: sticky;
+        top: 10px;
+        margin: 10px auto 0;
+        width: calc(100% - 28px);
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 20px;
+    }
+
+    .logo-container { margin-right: auto; }
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 25px;
+        padding: 8px 0 2px;
+    }
+    .con-btn { margin-left: auto; }
+
+    .hero { min-height: 690px; }
+    .hero-text { width: 90%; padding: 120px 25px 0; }
+    .intro { font-size: 1.1rem; }
+    .name { font-size: clamp(2.7rem, 8vw, 4rem); }
+    .description { width: 100%; font-size: 1.2rem; }
+    .spl-logo-con { width: 90%; margin: 45px auto 0; }
+    .separator {display: none; }
+
+    .head-con { width: 100%; gap: 15px; }
+    .line { flex: 1; width: auto; }
+    .i-am { font-size: 1.1rem; }
+    .abt-con { flex-direction: column; align-items: center; }
+    .abt-img { width: 95%; height: 280px; flex-basis: auto; }
+    .abt-text { width: 100%; }
+    .abt-text h1 { font-size: 2.8rem; }
+
+    .Education { padding-left: 18px; padding-right: 18px; }
+    .E-container {
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    .first-con, .second-con {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+    .first-con { order: 1; }
+    .line-con { display: none; }
+    .second-con { order: 2; }
+    .edu-info { width: min(100%, 650px); min-height: 145px; height: auto; }
+
+    .dev-first-con { height: auto; }
+    .dev-img-text-con { height: auto; min-height: 190px; }
+    .dev-logo-con { height: auto; min-height: 100px; flex-wrap: wrap; padding: 8px; }
+    .dev-second-con { height: auto; gap: 15px; }
+    .prog-con, .tool-con { height: auto; min-height: 150px; }
+    .sub-pro-tool-con { width: 55%; }
+    .logo-libray-con { flex: 1; min-width: 0; }
+    .Academic-con { margin-top: 20px; }
+    .sub-aca-con { flex-direction: column; align-items: center; gap: 15px; }
+    .acc-img-text, .acc-logo-con { width: 100%; }
+    .v-saparator { display: none; }
+
+    .portfolio-card {
+        width: 100%;
+        height: auto;
+        min-height: 260px;
+        padding: 18px;
+        gap: 18px;
+    }
+    .card-img { width: 48%; height: 230px; flex-shrink: 0; }
+    .card-details { gap: 20px; }
+    .more-project { height: auto; min-height: 110px; padding: 15px; gap: 15px; }
+    .more-project-text h2 { font-size: 2rem; text-align: center; }
+    .more-project-text p { font-size: 1rem; text-align: center; }
+
+    .mail-msg-con { flex-direction: column; align-items: stretch; }
+    .mail, .c-msg { width: 100%; }
+    .mail { height: auto; padding: 15px; }
+    .c-msg { min-height: 420px; height: auto; padding-bottom: 20px; }
+    footer { width: 100%; height: auto; min-height: 150px; padding: 15px 10px; }
+    .foot-logo-con { height: auto; flex-wrap: wrap; gap: 12px; }
+    .none, .back-to-top-btn-con { display: none; }
+    .social-icon-con { width: 100%; }
+    .social-icon-con ul { flex-wrap: wrap; justify-content: center; }
+    .social-icon-con ul li a { margin: 5px 10px; }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+    html { scroll-padding-top: 12px; }
+    .navbar {
+        position: relative;
+        top: auto;
+        width: calc(100% - 20px);
+        min-height: 0;
+        padding: 12px;
+        gap: 12px;
+        border-radius: 18px;
+    }
+    .logo-container { gap: 9px; }
+    .logo { width: 34px; height: 34px; }
+    .logo-text { font-size: 1.35rem; }
+    .logo-text span { font-size: 1.65rem; }
+    .nav-links { gap: 10px 17px; }
+    .nav-links a { font-size: .88rem; }
+    .con-btn { width: 105px; height: 34px; }
+    .con-btn a { font-size: .95rem; }
+
+    .hero {
+        min-height: 650px;
+        padding: 0 16px 35px;
+        background-position: 58% center;
+        background-image: none;
+    }
+    .separator{
+        display: none;
+    }
+    .hero-text { width: 100%; padding: 105px 4px 0; }
+    .intro { font-size: .85rem; padding-bottom: 18px; letter-spacing: .5px; }
+    .name { font-size: clamp(2.45rem, 11vw, 3.5rem); line-height: 1.12; }
+    .hero-text h2 { font-size: 1.45rem; line-height: 1.35; padding: 15px 0; }
+    .description { font-size: 1rem; line-height: 1.6; }
+    .btn-con { margin-top: 25px; gap: 10px; flex-wrap: wrap; }
+    .primary-btn, .secondary-btn {
+        width: auto;
+        min-width: 145px;
+        height: 45px;
+        margin-left: 0;
+        padding: 8px 13px;
+    }
+    .primary-btn a, .secondary-btn a { font-size: .9rem; }
+    .spl-logo-con {
+        width: 100%;
+        height: auto;
+        margin: 35px 0 0;
+        justify-content: space-between;
+        gap: 8px;
+    }
+    .spl, .grow {
+        width: 33.33%;
+        height: 45px;
+        padding: 0 4px;
+        gap: 5px;
+    }
+    .spl-logo { font-size: 1.45rem; }
+    .spl-text { font-size: .72rem; }
+    .separator { margin-top: 40px; }
+
+    .about, .Education, .skills, .projects, .contact {
+        padding: 65px 14px 40px;
+    }
+    .about { min-height: 0; }
+    .head-con { height: auto; gap: 10px; }
+    .abt { width: 105px; height: 38px; font-size: .75rem; flex-shrink: 0; }
+    .line { height: 2px; }
+    .i-am { font-size: .85rem; gap: 5px; flex-shrink: 0; }
+    .dot { width: 7px; height: 7px; }
+    .abt-con { margin-top: 25px; gap: 20px; }
+    .abt-img { width:95%; height: 230px; border-radius: 28px; }
+    .abt-text { padding: 20px 16px; border-radius: 24px; }
+    .abt-text h1 { font-size: 2rem; padding-bottom: 15px; }
+    .abt-text p { font-size: 1rem; line-height: 1.65; }
+    .abt-logo-con { margin-top: 18px; gap: 10px; }
+    .abt-logo {
+        width: 100%;
+        min-height: 68px;
+        height: auto;
+        padding: 10px;
+        gap: 12px;
+    }
+    .abt-logo i { font-size: 2.2rem; }
+    .abt-logo-text h2 { font-size: 1rem; }
+    .abt-logo-text p { font-size: .85rem; }
+
+    .Section-heading { min-height: 145px; }
+    .H-line { margin-top: 5px; width: 75%; }
+    .Sec-heading-text { font-size: 2.35rem; padding-top: 15px; text-align: center; }
+    .Section-heading p { max-width: 100%; font-size: .85rem; text-align: center; line-height: 1.5; }
+
+    .E-container { gap: 12px; }
+    .first-con, .second-con { gap: 12px; }
+    .edu-info {
+        width: 100%;
+        min-height: 125px;
+        padding: 12px;
+        gap: 12px;
+        border-radius: 16px;
+    }
+    .edu-logo { width: 65px; height: 65px; min-width: 65px; font-size: 2.5rem; border-radius: 12px; }
+    .edu-text { gap: 5px; min-width: 0; }
+    .edu-text h1 { font-size: 1.05rem; line-height: 1.3; }
+    .edu-text h3 { font-size: .85rem; }
+    .edu-text span { font-size: .85rem; line-height: 1.35; }
+    .edu-text p { font-size: .8rem; }
+
+    .dev-container { gap: 14px; }
+    .dev-first-con, .dev-second-con { width: 100%; }
+    .dev-first-con { border-radius: 14px; }
+    .dev-img-text-con {
+        padding: 14px;
+        min-height: 0;
+        height: auto;
+        gap: 10px;
+        align-items: center;
+    }
+    .dev-text { width: 62%; height: auto; gap: 12px; }
+    .dev-text h1 { font-size: 1.1rem; line-height: 1.35; }
+    .dev-text p { font-size: .85rem; line-height: 1.5; }
+    .active-btn { width: auto; height: auto; min-height: 27px; padding: 5px 9px; font-size: .72rem; }
+    .dev-img { width: 38%; height: 115px; }
+    .dev-logo-con { min-height: 0; padding: 8px 4px 12px; gap: 4px; }
+    .logo-text-con { width: 23%; height: auto; padding: 5px 2px; }
+    .pt-logo { width: 48px; height: 48px; margin: 0 auto 5px; }
+    .pt-text { width: 100%; height: auto; font-size: .75rem; text-align: center; }
+    .v-saparator { display: none; }
+
+    .prog-con, .tool-con {
+        width: 100%;
+        min-height: 0;
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        gap: 8px;
+    }
+    .sub-pro-tool-con {
+        width: 100%;
+        height: auto;
+        padding: 5px;
+        gap: 12px;
+    }
+    .pro-tool-logo-con { width: 75px; height: 75px; min-width: 75px; }
+    .py-logo, .vscode-logo { width: 100%; height: 100%; }
+    .pro-tool-text { width: auto; height: auto; flex: 1; gap: 7px; font-size: .85rem; }
+    .pro-tool-text h1, .pro-tool-text h3 { font-size: 1.05rem; }
+    .pro-tool-text a { width: auto; min-width: 140px; padding: 5px 10px; font-size: .8rem; }
+    .logo-libray-con { width: 100%; height: auto; justify-content: space-around; }
+    .logo-libray-con .logo-text-con { width: 30%; }
+    .Academic-con { margin-top: 15px; }
+    .sub-aca-con { padding: 12px; border-radius: 15px; }
+    .acc-img-text { width: 100%; height: auto; gap: 12px; justify-content: flex-start; }
+    .acc-img { width: 90px; min-width: 90px; height: 100px; }
+    .acc-text { width: auto; height: auto; flex: 1; gap: 8px; }
+    .acc-text h1 { font-size: 1.05rem; line-height: 1.35; }
+    .acc-text p { font-size: .8rem; line-height: 1.45; }
+    .acc-btn { width: 115px; height: 28px; font-size: .8rem; }
+    .acc-logo-con { width: 100%; height: auto; padding: 5px 0; flex-wrap: wrap; gap: 8px; }
+    .acc-sub-logo-text-con { width: calc(50% - 5px); height: 90px; }
+    .acc-logo { width: 48px; height: 48px; }
+    .acc-logo-text { font-size: .7rem; }
+
+    .projects { align-items: stretch; }
+    .portfolio-grid { width: 100%; height: auto; margin-top: 10px; gap: 14px; }
+    .portfolio-card {
+        width: 100%;
+        min-height: 0;
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px;
+        border-radius: 18px;
+        gap: 12px;
+    }
+    .card-img { width: 100%; height: 190px; border-radius: 14px; }
+    .card-details { width: 100%; gap: 12px; }
+    .card-details h2 { font-size: 1.2rem; }
+    .card-details p { font-size: .9rem; line-height: 1.5; }
+    .card-details button { width: 300%; max-width: 500px; height: 38px; font-size: .95rem;
+                background-color: rgb(210, 132, 16);
+                border: none;
+                color: black;
+    }
+    .more-project {
+        width: 100%;
+        min-height: 0;
+        height: auto;
+        margin-top: 15px;
+        padding: 15px 10px;
+        flex-direction: column;
+        text-align: center;
+        border-radius: 18px;
+        gap: 8px;
+    }
+    .bulb-icon { height: 65px; width: 65px; font-size: 3rem; }
+    .more-project-text h2 { font-size: 1.5rem; }
+    .more-project-text p { font-size: .85rem; line-height: 1.5; }
+    .plan-img { width: 140px; height: 75px; }
+
+    .mail-msg-con { gap: 15px; padding-top: 10px; }
+    .mail { width: 100%; border-radius: 18px; gap: 8px; }
+    .mail-img { width: 180px; height: 140px; }
+    .m-logo-text { height: 60px; gap: 12px; }
+    .ml-logo { width: 58px; height: 58px; min-width: 58px; font-size: 2rem; }
+    .ml-text p { font-size: 1rem; overflow-wrap: anywhere; }
+    .ml-text span{font-size: .7rem;}
+    .c-msg { width: 100%; min-height: 0; border-radius: 18px; }
+    .planeicon-text-con { width: auto; height: auto; margin: 18px 12px; padding: 0; gap: 12px; }
+    .plane-icon { width: 65px; height: 65px; min-width: 65px; }
+    .c-msg-text h2 { font-size: 1.2rem; }
+    .c-msg-text p { font-size: .85rem; line-height: 1.4; }
+    form { gap: 12px; padding: 0 12px 15px; }
+    .msg-input { width: 100%; height: 46px; padding-left: 15px; font-size: .9rem; }
+    #message { 
+        min-height: 110px;
+        max-width:100%;
+        min-width: 220px;
+     }
+    #btn { width: 100%; font-size: 1rem; }
+
+    footer { min-height: 0; padding: 18px 10px; }
+    footer p { font-size: 1.2rem; line-height: 1.5; }
+    .foot-logo-con { gap: 10px; }
+    .social-icon-con { height: auto; }
+    .social-icon-con ul { gap: 4px; }
+    .social-icon-con ul li a {
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 20px;
+        margin: 4px 5px;
+        border-width: 2px;
+    }
+}
+
+/* ---------- Very narrow phones ---------- */
+@media (max-width: 380px) {
+    .navbar { padding: 10px 8px; }
+    .logo-text { font-size: 1.15rem; }
+    .logo-text span { font-size: 1.4rem; }
+    .nav-links { gap: 9px 12px; }
+    .nav-links a { font-size: .8rem; }
+    .con-btn { width: 95px; }
+    .name { font-size: 2.25rem; }
+    .hero-text h2 { font-size: 1.25rem; }
+    .primary-btn, .secondary-btn { min-width: 132px; }
+    .edu-logo { width: 55px; min-width: 55px; height: 55px; font-size: 2rem; }
+    .edu-text h1 { font-size: .95rem; }
+    .acc-img { width: 75px; min-width: 75px; }
+}
