@@ -1137,6 +1137,14 @@ header {
     position: relative;
 
 }
+.m-logo-text:hover{
+    .fa-location-dot,.fa-envelope{
+        color: red;
+    }
+    .ml-text span {
+        color: rgb(237, 85, 85);
+    }
+}
 .m-logo-text::after{
     content: "";
     position: absolute;
