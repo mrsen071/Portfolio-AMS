@@ -294,12 +294,13 @@ img, video, iframe {
     }
     .spl, .grow {
         width: 33.33%;
-        height: 45px;
+        height: 30px;
         padding: 0 4px;
         gap: 5px;
+        cursor: none;
     }
-    .spl-logo { font-size: 1.45rem; }
-    .spl-text { font-size: .72rem; }
+    .spl-logo { font-size: 1.2rem; }
+    .spl-text { font-size: .60rem; }
     .separator { margin-top: 40px; }
 
     .about, .Education, .skills, .projects, .contact {
