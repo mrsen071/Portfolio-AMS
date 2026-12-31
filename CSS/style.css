@@ -201,23 +201,20 @@ header {
     justify-content: center;
     background-color: #8b5cf6;
     border-radius: 50px;
-    border: 2px solid #8b5cf6;
     padding: 5px;
     margin-left: 45px;
-    cursor: pointer;
-    transition: all .5s ease-in;
-}
-.primary-btn a {
     text-decoration: none;
     color: #ffffff;
     font-size: 1.1rem;
     font-weight: 400;
+    cursor: pointer;
+    transition: all .5s ;
 }
 .primary-btn:hover{
-    transition: all .5s ease-in;
-    background-color: transparent;
+    transition:  .5s ;
+    background-color: #F5B041;
+    color: black;
 }
-
 .secondary-btn{
     height: 50px;
     width: 160px;
@@ -228,25 +225,18 @@ header {
     background-color:transparent;
     border: 2px solid #8b5cf6;
     border-radius: 50px;
-    cursor: pointer;
-    transition: all .5s ease-in;
-}
-.secondary-btn a {
     text-decoration: none;
     color: #ffffff;
     font-size: 1.1rem;
     font-weight: 400;
-    transition: all .5s ease-in;
+    transition:  .5s ;
+    cursor: pointer;
 }
 .secondary-btn:hover{
-    background-color: #8b5cf6;
-    transition: all .5s ease-in;
-}
-.secondary-btn a:hover{
-    transition: all .5s ease-in;
-    color: #09090f;
-    
-
+    background-color: #F5B041;
+    border: transparent;
+    transition:  .5s ;
+    color: black;
 }
 .spl-logo-con{
     margin-top: 70px;
