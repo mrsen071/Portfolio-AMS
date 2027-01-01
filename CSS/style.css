@@ -121,23 +121,48 @@ header {
     font-weight: 500;
     transition: all .3s ease-in;
 }
-.msg-con{
-    height: 100vh;
-    width: 100%;
+.manu-bar{
+    color: #ffffff;
+    font-size: 1.3rem;
     display: none;
 }
-.msg{
-    color: #ffffff;
-    height: 70vh;
+.side-bar{
+    position: fixed;
+    top:75px;
+    right: 10px;
+    height: 100vw;
     width: 60vw;
-    background-color: #11111f;
-    display: flex;
+    background-color:#11111f;
+    border-radius: 20px;
+    z-index: 999;
+    box-shadow: -10px 0 10px rgba(30, 28, 23, 0.25);
+    display: none;
     flex-direction: column;
     align-items: center;
-    justify-content:space-around;
-    padding: 20px;
-    border-radius: 25px;
-    border: 2px solid #a1a1aa;
+    justify-content: space-around;
+}
+.side-bar a {
+    text-decoration: none;
+    color: #ffffff;
+    height: 50px;
+    width: 97%;
+    font-size: 1.3rem;
+    background-color:transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    transition: .5s;
+
+}
+.side-bar a:hover{
+    transition: .5s;
+    background-color: #F5B041;
+    color: black;
+}
+.side-bar.open{
+    display: flex;
+    flex-direction: column;
 }
 .hero{
     height: 800px;

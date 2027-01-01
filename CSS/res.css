@@ -245,7 +245,8 @@ img, video, iframe {
 @media (max-width: 600px) {
     html { scroll-padding-top: 12px; }
     .navbar {
-        position: relative;
+        position: fixed;
+        margin-top: 70px;
         top: auto;
         width: calc(100% - 20px);
         min-height: 0;
@@ -257,10 +258,13 @@ img, video, iframe {
     .logo { width: 34px; height: 34px; font-size: 1rem; }
     .logo-text { font-size: 1.35rem; }
     .logo-text span { font-size: 1.65rem; }
-    .nav-links { gap: 10px 17px; }
+    .nav-links { gap: 10px 17px; display: none; }
     .nav-links a { font-size: .88rem; }
-    .con-btn { width: 105px; height: 34px; }
+    .con-btn { width: 105px; height: 34px; display: none; }
     .con-btn a { font-size: .95rem; }
+    .manu-bar {
+        display: block;
+    }
 
     .hero {
         min-height: 650px;
