@@ -265,6 +265,9 @@ img, video, iframe {
     .manu-bar {
         display: block;
     }
+    .side-bar a {
+        cursor: none;
+    }
 
     .hero {
         min-height: 650px;
